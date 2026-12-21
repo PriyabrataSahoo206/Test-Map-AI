@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --swiggy-orange: #ff5200;
+  --swiggy-orange-hover: #fc8019;
+  --swiggy-salt: #ffede3;
+  --swiggy-salt-soft: #fdf5ee;
+  --swiggy-border-active: #fad2bb;
+  --swiggy-green: #1ba672;
+  --swiggy-ink: rgba(2, 6, 12, 0.92);
+  --swiggy-muted: #686b78;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: var(--swiggy-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Swiggy-style subtle horizontal scrollbar hiding */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Swiggy slider styling */
+input[type="range"].swiggy-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: #ffede3;
+  outline: none;
+}
+
+input[type="range"].swiggy-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ff5200;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(255, 82, 0, 0.35);
+  cursor: pointer;
+}
+
+input[type="range"].swiggy-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ff5200;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(255, 82, 0, 0.35);
+  cursor: pointer;
+}
+
+/* Veg / Non-Veg official square dot indicator */
+.veg-indicator {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.veg-indicator::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+}
+.veg-indicator.is-veg {
+  border: 1.5px solid #1ba672;
+}
+.veg-indicator.is-veg::after {
+  background-color: #1ba672;
+}
+.veg-indicator.is-nonveg {
+  border: 1.5px solid #e43b4f;
+}
+.veg-indicator.is-nonveg::after {
+  background-color: #e43b4f;
+}
+.veg-indicator.is-egg {
+  border: 1.5px solid #d97706;
+}
+.veg-indicator.is-egg::after {
+  background-color: #d97706;
+}

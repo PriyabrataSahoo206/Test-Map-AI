@@ -1,0 +1,172 @@
+{
+  "entities": {
+    "Restaurant": {
+      "title": "Restaurant",
+      "description": "Demo catalogue restaurant metadata with separate sponsorship flag.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "maxLength": 120 },
+        "area": { "type": "string", "maxLength": 64 },
+        "cuisine_region": { "type": "string", "maxLength": 64 },
+        "rating": { "type": "number" },
+        "is_sponsored": { "type": "boolean" },
+        "data_source": { "type": "string", "enum": ["DEMO_CATALOGUE"] },
+        "seeded_by": { "type": "string", "maxLength": 128 },
+        "updated_at": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "name", "area", "rating", "is_sponsored", "data_source", "seeded_by", "updated_at"]
+    },
+    "Dish": {
+      "title": "Dish",
+      "description": "Student menu dish with 6D sensory vector (1-10 scale) and explicit confidence flag.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "restaurant_id": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "restaurant_name": { "type": "string", "maxLength": 120 },
+        "name": { "type": "string", "maxLength": 140 },
+        "description": { "type": "string", "maxLength": 400 },
+        "price": { "type": "number" },
+        "cuisine": { "type": "string", "maxLength": 64 },
+        "meal_types": { "type": "array" },
+        "dietary_label": { "type": "string", "enum": ["veg", "egg", "non-veg"] },
+        "ingredients": { "type": "array" },
+        "allergens": { "type": "array" },
+        "taste_vector": { "type": "object" },
+        "area": { "type": "string", "maxLength": 64 },
+        "prep_minutes": { "type": "number" },
+        "is_available": { "type": "boolean" },
+        "community_positive_count": { "type": "number" },
+        "community_total_count": { "type": "number" },
+        "confidence_flag": { "type": "string", "enum": ["VERIFIED", "ESTIMATED"] },
+        "data_source": { "type": "string", "enum": ["DEMO_CATALOGUE"] },
+        "seeded_by": { "type": "string", "maxLength": 128 },
+        "updated_at": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id",
+        "restaurant_id",
+        "restaurant_name",
+        "name",
+        "price",
+        "cuisine",
+        "meal_types",
+        "dietary_label",
+        "ingredients",
+        "allergens",
+        "taste_vector",
+        "area",
+        "is_available",
+        "confidence_flag",
+        "data_source",
+        "seeded_by",
+        "updated_at"
+      ]
+    },
+    "TasteProfile": {
+      "title": "TasteProfile",
+      "description": "Private student Taste Passport storing 6D palate preferences, exclusions, and optional home region.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "palate_vector": { "type": "object" },
+        "preferred_ingredients": { "type": "array" },
+        "excluded_ingredients": { "type": "array" },
+        "dietary_preference": { "type": "string", "enum": ["any", "veg", "egg", "non-veg"] },
+        "default_budget": { "type": "number" },
+        "home_region": { "type": "string", "maxLength": 64 },
+        "consent_given": { "type": "boolean" },
+        "created_at": { "type": "string", "format": "date-time" },
+        "updated_at": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "palate_vector",
+        "preferred_ingredients",
+        "excluded_ingredients",
+        "dietary_preference",
+        "default_budget",
+        "consent_given",
+        "created_at",
+        "updated_at"
+      ]
+    },
+    "FeedbackLog": {
+      "title": "FeedbackLog",
+      "description": "Immutable timestamped student feedback event and resulting 6D palate vector delta.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "dish_id": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "dish_name": { "type": "string", "maxLength": 140 },
+        "signal": {
+          "type": "string",
+          "enum": ["matches", "too_spicy", "too_oily", "not_familiar", "save", "not_for_me"]
+        },
+        "vector_delta": { "type": "object" },
+        "created_at": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "uid", "dish_id", "dish_name", "signal", "vector_delta", "created_at"]
+    },
+    "SavedDish": {
+      "title": "SavedDish",
+      "description": "Student bookmark referencing a dish in the demo catalogue.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 160, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "dish_id": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "dish_name": { "type": "string", "maxLength": 140 },
+        "restaurant_name": { "type": "string", "maxLength": 120 },
+        "price": { "type": "number" },
+        "cuisine": { "type": "string", "maxLength": 64 },
+        "dietary_label": { "type": "string", "enum": ["veg", "egg", "non-veg"] },
+        "confidence_flag": { "type": "string", "enum": ["VERIFIED", "ESTIMATED"] },
+        "created_at": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "uid", "dish_id", "dish_name", "restaurant_name", "price", "cuisine", "dietary_label", "confidence_flag", "created_at"]
+    },
+    "CatalogueMeta": {
+      "title": "CatalogueMeta",
+      "description": "Sentinel document tracking idempotent demo catalogue initialization.",
+      "type": "object",
+      "properties": {
+        "seeded": { "type": "boolean" },
+        "dish_count": { "type": "number" },
+        "restaurant_count": { "type": "number" },
+        "data_source": { "type": "string", "enum": ["DEMO_CATALOGUE"] },
+        "seeded_by": { "type": "string", "maxLength": 128 },
+        "updated_at": { "type": "string", "format": "date-time" }
+      },
+      "required": ["seeded", "dish_count", "restaurant_count", "data_source", "seeded_by", "updated_at"]
+    }
+  },
+  "firestore": {
+    "/restaurants/{restaurantId}": {
+      "schema": { "$ref": "#/entities/Restaurant" },
+      "description": "Public demo restaurant metadata."
+    },
+    "/dishes/{dishId}": {
+      "schema": { "$ref": "#/entities/Dish" },
+      "description": "Public 45-dish student demo catalogue."
+    },
+    "/taste_profiles/{uid}": {
+      "schema": { "$ref": "#/entities/TasteProfile" },
+      "description": "Private owner-scoped Taste Passport."
+    },
+    "/feedback_logs/{logId}": {
+      "schema": { "$ref": "#/entities/FeedbackLog" },
+      "description": "Private owner-scoped immutable feedback log."
+    },
+    "/saved_dishes/{saveId}": {
+      "schema": { "$ref": "#/entities/SavedDish" },
+      "description": "Private owner-scoped saved dishes."
+    },
+    "/meta/{docId}": {
+      "schema": { "$ref": "#/entities/CatalogueMeta" },
+      "description": "Sentinel metadata preventing duplicate catalogue seeding."
+    }
+  }
+}

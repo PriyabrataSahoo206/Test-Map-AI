@@ -1,0 +1,2253 @@
+[
+  {
+    "id": "dish_01",
+    "name": "Pakhala Bhata with Aloo Bharta & Badi Chura",
+    "restaurant": "Utkal Kitchen House",
+    "price": 135,
+    "meal": [
+      "lunch"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "rice",
+      "curd",
+      "potato",
+      "mustard oil",
+      "green chili",
+      "roasted lentils",
+      "lemon",
+      "salt"
+    ],
+    "tags": [
+      "Odia",
+      "Gluten-Free",
+      "Mild",
+      "Light"
+    ],
+    "vec": {
+      "spice": 2.5,
+      "sour": 7.2,
+      "sweet": 1.2,
+      "salt": 5.8,
+      "richness": 2.2,
+      "texture": 3.5
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍛",
+    "rating": 4.5,
+    "desc": "Fermented rice soaked in cooling curd water served with smashed spiced potato, roasted lentil nuggets, and mustard oil.",
+    "cuisine_region": "Odia",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 15,
+    "community_positive_count": 38,
+    "community_total_count": 42,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_02",
+    "name": "Dalma with Steamed Arwa Rice",
+    "restaurant": "Utkal Kitchen House",
+    "price": 145,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "toor dal",
+      "rice",
+      "pumpkin",
+      "raw papaya",
+      "brinjal",
+      "cumin",
+      "ghee",
+      "ginger"
+    ],
+    "tags": [
+      "Odia",
+      "Jain-Friendly",
+      "Gluten-Free",
+      "Mild",
+      "Light"
+    ],
+    "vec": {
+      "spice": 2.8,
+      "sour": 2.5,
+      "sweet": 3.2,
+      "salt": 5.2,
+      "richness": 3.5,
+      "texture": 3
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍛",
+    "rating": 4.5,
+    "desc": "Slow-simmered toor dal with raw papaya, pumpkin, brinjal, and roasted cumin-chili tadka in light ghee.",
+    "cuisine_region": "Odia",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": true,
+    "is_gluten_free": true,
+    "prep_minutes": 20,
+    "community_positive_count": 44,
+    "community_total_count": 48,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_03",
+    "name": "Santula Boiled Veg Medley",
+    "restaurant": "Utkal Kitchen House",
+    "price": 115,
+    "meal": [
+      "dinner"
+    ],
+    "diet": "vegan",
+    "ingredients": [
+      "potato",
+      "carrot",
+      "beans",
+      "brinjal",
+      "raw papaya",
+      "garlic",
+      "mustard oil",
+      "green chili"
+    ],
+    "tags": [
+      "Odia",
+      "Gluten-Free",
+      "Budget Pick",
+      "Mild",
+      "Light"
+    ],
+    "vec": {
+      "spice": 2.2,
+      "sour": 1.2,
+      "sweet": 2.8,
+      "salt": 4.8,
+      "richness": 1.8,
+      "texture": 3.8
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍛",
+    "rating": 4.5,
+    "desc": "Comforting steamed mixed vegetables finished with light garlic-mustard oil and green chilies.",
+    "cuisine_region": "Odia",
+    "allergens": [],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 18,
+    "community_positive_count": 24,
+    "community_total_count": 28,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_04",
+    "name": "Chhatu Besara (Mushroom Mustard Curry)",
+    "restaurant": "Utkal Kitchen House",
+    "price": 165,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "vegan",
+    "ingredients": [
+      "mushroom",
+      "mustard seeds",
+      "garlic",
+      "tomato",
+      "mustard oil",
+      "turmeric",
+      "dried mango"
+    ],
+    "tags": [
+      "Odia",
+      "Gluten-Free"
+    ],
+    "vec": {
+      "spice": 6.2,
+      "sour": 5.5,
+      "sweet": 1,
+      "salt": 6,
+      "richness": 4.5,
+      "texture": 5.2
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "ESTIMATED",
+    "emoji": "🍛",
+    "rating": 4.5,
+    "desc": "Button mushrooms cooked in pungent mustard-garlic paste with dried mango and tomatoes.",
+    "cuisine_region": "Odia",
+    "allergens": [],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 22,
+    "community_positive_count": 19,
+    "community_total_count": 25,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_05",
+    "name": "Aloo Dum & Dahi Vada Plate",
+    "restaurant": "Utkal Kitchen House",
+    "price": 110,
+    "meal": [
+      "breakfast",
+      "snack"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "urad dal",
+      "curd",
+      "potato",
+      "onion",
+      "sev",
+      "roasted cumin",
+      "green chili",
+      "tamarind"
+    ],
+    "tags": [
+      "Odia",
+      "Gluten-Free",
+      "Quick",
+      "Budget Pick"
+    ],
+    "vec": {
+      "spice": 6.4,
+      "sour": 6.8,
+      "sweet": 2.8,
+      "salt": 6.5,
+      "richness": 4.2,
+      "texture": 4.8
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍛",
+    "rating": 4.5,
+    "desc": "Cuttack-style soft lentil fritters soaked in seasoned curd topped with spicy potato curry and sev.",
+    "cuisine_region": "Odia",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 12,
+    "community_positive_count": 51,
+    "community_total_count": 57,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_06",
+    "name": "Bhapa Dim Curry & Gobindobhog Rice",
+    "restaurant": "Ballygunge Tiffin Room",
+    "price": 155,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "egg",
+    "ingredients": [
+      "egg",
+      "mustard seeds",
+      "coconut",
+      "rice",
+      "green chili",
+      "mustard oil",
+      "turmeric"
+    ],
+    "tags": [
+      "Bengali",
+      "Gluten-Free"
+    ],
+    "vec": {
+      "spice": 5.2,
+      "sour": 1.8,
+      "sweet": 2.4,
+      "salt": 5.8,
+      "richness": 5.8,
+      "texture": 4.2
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍲",
+    "rating": 4.4,
+    "desc": "Boiled eggs gently simmered in creamy mustard-coconut gravy with green chilies and fragrant short-grain rice.",
+    "cuisine_region": "Bengali",
+    "allergens": [
+      "egg"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 20,
+    "community_positive_count": 33,
+    "community_total_count": 37,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_07",
+    "name": "Bengali Khichuri & Begun Bhaja",
+    "restaurant": "Ballygunge Tiffin Room",
+    "price": 150,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "moong dal",
+      "rice",
+      "brinjal",
+      "ghee",
+      "ginger",
+      "bay leaf",
+      "turmeric",
+      "peas"
+    ],
+    "tags": [
+      "Bengali",
+      "Jain-Friendly",
+      "Gluten-Free",
+      "Mild"
+    ],
+    "vec": {
+      "spice": 2.6,
+      "sour": 1,
+      "sweet": 3.6,
+      "salt": 5.2,
+      "richness": 5,
+      "texture": 3.4
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍲",
+    "rating": 4.4,
+    "desc": "Roasted moong dal and rice khichuri with ginger, whole spices, and crispy pan-fried eggplant slices.",
+    "cuisine_region": "Bengali",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": true,
+    "is_gluten_free": true,
+    "prep_minutes": 22,
+    "community_positive_count": 41,
+    "community_total_count": 44,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_08",
+    "name": "Kosha Mangsho with Luchi (3 pcs)",
+    "restaurant": "Ballygunge Tiffin Room",
+    "price": 275,
+    "meal": [
+      "dinner"
+    ],
+    "diet": "non-veg",
+    "ingredients": [
+      "mutton",
+      "onion",
+      "garlic",
+      "ginger",
+      "mustard oil",
+      "whole spices",
+      "wheat flour"
+    ],
+    "tags": [
+      "Bengali",
+      "Bold Spice"
+    ],
+    "vec": {
+      "spice": 7.2,
+      "sour": 1.8,
+      "sweet": 2.2,
+      "salt": 6.8,
+      "richness": 8.8,
+      "texture": 6.4
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍲",
+    "rating": 4.4,
+    "desc": "Slow-braised spiced mutton in dark caramelized onion gravy paired with golden puffed flour luchis.",
+    "cuisine_region": "Bengali",
+    "allergens": [
+      "gluten"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 28,
+    "community_positive_count": 47,
+    "community_total_count": 52,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_09",
+    "name": "Shukto Mixed Bitter-Sweet Curry & Rice",
+    "restaurant": "Ballygunge Tiffin Room",
+    "price": 160,
+    "meal": [
+      "lunch"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "potato",
+      "drumstick",
+      "bitter gourd",
+      "raw banana",
+      "milk",
+      "poppy seeds",
+      "ginger",
+      "rice"
+    ],
+    "tags": [
+      "Bengali",
+      "Jain-Friendly",
+      "Gluten-Free",
+      "Mild"
+    ],
+    "vec": {
+      "spice": 1.5,
+      "sour": 1,
+      "sweet": 4.8,
+      "salt": 4.4,
+      "richness": 4,
+      "texture": 3.6
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "ESTIMATED",
+    "emoji": "🍲",
+    "rating": 4.4,
+    "desc": "Traditional comforting medley of bitter gourd, drumstick, banana, and potato in light milk-poppy gravy.",
+    "cuisine_region": "Bengali",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": true,
+    "is_gluten_free": true,
+    "prep_minutes": 22,
+    "community_positive_count": 15,
+    "community_total_count": 20,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_10",
+    "name": "Kolkata Egg Chicken Roll",
+    "restaurant": "Ballygunge Tiffin Room",
+    "price": 135,
+    "meal": [
+      "snack",
+      "dinner",
+      "late_night"
+    ],
+    "diet": "non-veg",
+    "ingredients": [
+      "chicken",
+      "egg",
+      "wheat flour",
+      "onion",
+      "lemon",
+      "green chili",
+      "chaat masala"
+    ],
+    "tags": [
+      "Bengali"
+    ],
+    "vec": {
+      "spice": 6.6,
+      "sour": 4.8,
+      "sweet": 1.4,
+      "salt": 7.2,
+      "richness": 6.2,
+      "texture": 7.2
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍲",
+    "rating": 4.4,
+    "desc": "Flaky paratha wrapped with egg, peppery chicken tikka strips, crunchy onions, lemon juice, and chaat masala.",
+    "cuisine_region": "Bengali",
+    "allergens": [
+      "gluten",
+      "egg"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 14,
+    "community_positive_count": 62,
+    "community_total_count": 68,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_11",
+    "name": "Ghee Podi Thatte Idli (2 pcs)",
+    "restaurant": "Malgudi Darshini",
+    "price": 95,
+    "meal": [
+      "breakfast",
+      "snack"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "rice",
+      "urad dal",
+      "ghee",
+      "roasted lentils",
+      "red chili",
+      "coconut chutney"
+    ],
+    "tags": [
+      "South Indian",
+      "Jain-Friendly",
+      "Gluten-Free",
+      "Quick",
+      "Budget Pick"
+    ],
+    "vec": {
+      "spice": 4.8,
+      "sour": 2.8,
+      "sweet": 1.6,
+      "salt": 5.6,
+      "richness": 5.8,
+      "texture": 3
+    },
+    "area": "Indiranagar",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥞",
+    "rating": 4.6,
+    "desc": "Soft wide steamed rice-lentil cakes bathed in aromatic ghee and spicy roasted lentil gun-powder.",
+    "cuisine_region": "South Indian",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": true,
+    "is_gluten_free": true,
+    "prep_minutes": 10,
+    "community_positive_count": 74,
+    "community_total_count": 80,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_12",
+    "name": "Bisi Bele Bath with Boondi",
+    "restaurant": "Malgudi Darshini",
+    "price": 115,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "rice",
+      "toor dal",
+      "tamarind",
+      "ghee",
+      "carrot",
+      "peas",
+      "cashew",
+      "boondi",
+      "sambar spices"
+    ],
+    "tags": [
+      "South Indian",
+      "Gluten-Free",
+      "Quick",
+      "Budget Pick"
+    ],
+    "vec": {
+      "spice": 5.4,
+      "sour": 6.2,
+      "sweet": 3,
+      "salt": 6.4,
+      "richness": 6.2,
+      "texture": 4.4
+    },
+    "area": "Indiranagar",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥞",
+    "rating": 4.6,
+    "desc": "Tangy tamarind-spiced rice and lentil mash loaded with vegetables and topped with crunchy salted boondi.",
+    "cuisine_region": "South Indian",
+    "allergens": [
+      "dairy",
+      "tree nuts"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 12,
+    "community_positive_count": 55,
+    "community_total_count": 62,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_13",
+    "name": "Tempering Curd Rice with Pomegranate",
+    "restaurant": "Malgudi Darshini",
+    "price": 90,
+    "meal": [
+      "lunch",
+      "dinner",
+      "late_night"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "rice",
+      "curd",
+      "milk",
+      "mustard seeds",
+      "curry leaves",
+      "pomegranate",
+      "ginger",
+      "green chili"
+    ],
+    "tags": [
+      "South Indian",
+      "Jain-Friendly",
+      "Gluten-Free",
+      "Quick",
+      "Budget Pick",
+      "Mild"
+    ],
+    "vec": {
+      "spice": 1.6,
+      "sour": 5.8,
+      "sweet": 2.8,
+      "salt": 4.8,
+      "richness": 4.5,
+      "texture": 2.4
+    },
+    "area": "Indiranagar",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥞",
+    "rating": 4.6,
+    "desc": "Cool creamy curd rice tempered with mustard seeds, curry leaves, green chili, and sweet pomegranate jewels.",
+    "cuisine_region": "South Indian",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": true,
+    "is_gluten_free": true,
+    "prep_minutes": 8,
+    "community_positive_count": 49,
+    "community_total_count": 53,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_14",
+    "name": "Crispy Benne Masala Dosa",
+    "restaurant": "Malgudi Darshini",
+    "price": 120,
+    "meal": [
+      "breakfast",
+      "snack",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "rice",
+      "urad dal",
+      "butter",
+      "potato",
+      "onion",
+      "turmeric",
+      "coconut chutney"
+    ],
+    "tags": [
+      "South Indian",
+      "Gluten-Free"
+    ],
+    "vec": {
+      "spice": 3.6,
+      "sour": 2.4,
+      "sweet": 2,
+      "salt": 5.8,
+      "richness": 7.2,
+      "texture": 8.6
+    },
+    "area": "Indiranagar",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥞",
+    "rating": 4.6,
+    "desc": "Thick golden butter-roasted fermented crepe stuffed with lightly spiced turmeric potato palya.",
+    "cuisine_region": "South Indian",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 14,
+    "community_positive_count": 83,
+    "community_total_count": 90,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_15",
+    "name": "Malabar Parotta & Veg Kurma",
+    "restaurant": "Malgudi Darshini",
+    "price": 130,
+    "meal": [
+      "dinner",
+      "late_night"
+    ],
+    "diet": "vegan",
+    "ingredients": [
+      "wheat flour",
+      "coconut",
+      "cashew",
+      "potato",
+      "carrot",
+      "peas",
+      "fennel",
+      "curry leaves"
+    ],
+    "tags": [
+      "South Indian"
+    ],
+    "vec": {
+      "spice": 3.4,
+      "sour": 1.4,
+      "sweet": 3.4,
+      "salt": 5.2,
+      "richness": 6.8,
+      "texture": 7.6
+    },
+    "area": "Indiranagar",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥞",
+    "rating": 4.6,
+    "desc": "Two flaky layered parottas served with mild coconut-cashew vegetable kurma.",
+    "cuisine_region": "South Indian",
+    "allergens": [
+      "gluten",
+      "tree nuts"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 15,
+    "community_positive_count": 41,
+    "community_total_count": 45,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_16",
+    "name": "Spicy Lemon Rasam Rice Bowl",
+    "restaurant": "Malgudi Darshini",
+    "price": 99,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "vegan",
+    "ingredients": [
+      "rice",
+      "tomato",
+      "tamarind",
+      "black pepper",
+      "garlic",
+      "lemon",
+      "cumin",
+      "coriander"
+    ],
+    "tags": [
+      "South Indian",
+      "Gluten-Free",
+      "Quick",
+      "Budget Pick",
+      "Light"
+    ],
+    "vec": {
+      "spice": 5.8,
+      "sour": 8.6,
+      "sweet": 1,
+      "salt": 6.2,
+      "richness": 1.5,
+      "texture": 2.2
+    },
+    "area": "Indiranagar",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥞",
+    "rating": 4.6,
+    "desc": "Peppery tamarind-tomato rasam poured over soft rice with crisp papad on the side.",
+    "cuisine_region": "South Indian",
+    "allergens": [],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 10,
+    "community_positive_count": 31,
+    "community_total_count": 36,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_17",
+    "name": "Amritsari Aloo Kulcha with Chole",
+    "restaurant": "Amritsari Kulcha Hub",
+    "price": 145,
+    "meal": [
+      "breakfast",
+      "lunch"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "wheat flour",
+      "potato",
+      "butter",
+      "chickpeas",
+      "onion",
+      "dried mango",
+      "coriander"
+    ],
+    "tags": [
+      "Punjabi"
+    ],
+    "vec": {
+      "spice": 6,
+      "sour": 5.2,
+      "sweet": 1.4,
+      "salt": 7.2,
+      "richness": 8,
+      "texture": 8.4
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🫓",
+    "rating": 4.3,
+    "desc": "Crisp tandoor-baked stuffed flatbread brushed with butter, paired with tangy dark chickpea curry.",
+    "cuisine_region": "Punjabi",
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 18,
+    "community_positive_count": 58,
+    "community_total_count": 64,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_18",
+    "name": "Home-Style Rajma Chawal Bowl",
+    "restaurant": "Amritsari Kulcha Hub",
+    "price": 135,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "kidney beans",
+      "rice",
+      "tomato",
+      "onion",
+      "ginger",
+      "garlic",
+      "butter",
+      "cumin"
+    ],
+    "tags": [
+      "Punjabi",
+      "Gluten-Free"
+    ],
+    "vec": {
+      "spice": 4.4,
+      "sour": 3.2,
+      "sweet": 2.2,
+      "salt": 6,
+      "richness": 5.4,
+      "texture": 3.6
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🫓",
+    "rating": 4.3,
+    "desc": "Slow-cooked red kidney beans in light tomato-ginger masala over fluffy basmati rice.",
+    "cuisine_region": "Punjabi",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 15,
+    "community_positive_count": 69,
+    "community_total_count": 74,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_19",
+    "name": "Kadhi Pakora with Jeera Rice",
+    "restaurant": "Amritsari Kulcha Hub",
+    "price": 130,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "curd",
+      "besan",
+      "rice",
+      "onion",
+      "turmeric",
+      "fenugreek",
+      "red chili",
+      "cumin"
+    ],
+    "tags": [
+      "Punjabi",
+      "Gluten-Free"
+    ],
+    "vec": {
+      "spice": 4.2,
+      "sour": 7.8,
+      "sweet": 1.6,
+      "salt": 6.2,
+      "richness": 4.8,
+      "texture": 3.8
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🫓",
+    "rating": 4.3,
+    "desc": "Tangy yogurt-besan curry studded with onion fritters served beside cumin-tempered basmati rice.",
+    "cuisine_region": "Punjabi",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 16,
+    "community_positive_count": 37,
+    "community_total_count": 41,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_20",
+    "name": "Paneer Bhurji & 2 Phulkas",
+    "restaurant": "Amritsari Kulcha Hub",
+    "price": 175,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "paneer",
+      "tomato",
+      "onion",
+      "green chili",
+      "peas",
+      "wheat flour",
+      "butter"
+    ],
+    "tags": [
+      "Punjabi"
+    ],
+    "vec": {
+      "spice": 5,
+      "sour": 2.4,
+      "sweet": 2.4,
+      "salt": 6.2,
+      "richness": 6.6,
+      "texture": 5.2
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🫓",
+    "rating": 4.3,
+    "desc": "Fresh scrambled cottage cheese tossed with tomatoes, peas, green chilies, and warm whole-wheat rotis.",
+    "cuisine_region": "Punjabi",
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 18,
+    "community_positive_count": 46,
+    "community_total_count": 51,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_21",
+    "name": "Creamy Dal Makhani & Garlic Naan",
+    "restaurant": "Amritsari Kulcha Hub",
+    "price": 215,
+    "meal": [
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "urad dal",
+      "kidney beans",
+      "butter",
+      "cream",
+      "tomato",
+      "garlic",
+      "wheat flour"
+    ],
+    "tags": [
+      "Punjabi",
+      "Mild"
+    ],
+    "vec": {
+      "spice": 3,
+      "sour": 2.2,
+      "sweet": 3.6,
+      "salt": 6,
+      "richness": 9.4,
+      "texture": 3.2
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🫓",
+    "rating": 4.3,
+    "desc": "Overnight-simmered black lentils enriched with butter and cream, paired with crisp garlic naan.",
+    "cuisine_region": "Punjabi",
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 22,
+    "community_positive_count": 64,
+    "community_total_count": 70,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_22",
+    "name": "Hyderabadi Chicken Dum Biryani (Half)",
+    "restaurant": "Deccan Bawarchi Mess",
+    "price": 185,
+    "meal": [
+      "lunch",
+      "dinner",
+      "late_night"
+    ],
+    "diet": "non-veg",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "curd",
+      "onion",
+      "mint",
+      "saffron",
+      "whole spices",
+      "ghee",
+      "peanut"
+    ],
+    "tags": [
+      "Hyderabadi",
+      "Gluten-Free",
+      "Bold Spice"
+    ],
+    "vec": {
+      "spice": 7.8,
+      "sour": 3,
+      "sweet": 1.6,
+      "salt": 7.2,
+      "richness": 7.6,
+      "texture": 5.6
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍚",
+    "rating": 4.4,
+    "desc": "Aromatic long-grain basmati layered with spiced marinated chicken, saffron, fried onions, and mirchi ka salan.",
+    "cuisine_region": "Hyderabadi",
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 16,
+    "community_positive_count": 88,
+    "community_total_count": 95,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_23",
+    "name": "Khatti Dal & Tala Hua Paneer Bowl",
+    "restaurant": "Deccan Bawarchi Mess",
+    "price": 160,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "toor dal",
+      "tamarind",
+      "paneer",
+      "garlic",
+      "curry leaves",
+      "rice",
+      "red chili"
+    ],
+    "tags": [
+      "Hyderabadi",
+      "Gluten-Free"
+    ],
+    "vec": {
+      "spice": 5.6,
+      "sour": 8,
+      "sweet": 1.2,
+      "salt": 6.4,
+      "richness": 4.4,
+      "texture": 4.6
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "ESTIMATED",
+    "emoji": "🍚",
+    "rating": 4.4,
+    "desc": "Classic Hyderabadi tangy tamarind toor dal paired with crisp spiced paneer cubes and steamed rice.",
+    "cuisine_region": "Hyderabadi",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 18,
+    "community_positive_count": 22,
+    "community_total_count": 28,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_24",
+    "name": "Double Egg Zafrani Biryani",
+    "restaurant": "Deccan Bawarchi Mess",
+    "price": 145,
+    "meal": [
+      "lunch",
+      "dinner",
+      "late_night"
+    ],
+    "diet": "egg",
+    "ingredients": [
+      "egg",
+      "rice",
+      "curd",
+      "onion",
+      "mint",
+      "saffron",
+      "whole spices",
+      "ghee"
+    ],
+    "tags": [
+      "Hyderabadi",
+      "Gluten-Free"
+    ],
+    "vec": {
+      "spice": 6.4,
+      "sour": 2.8,
+      "sweet": 1.8,
+      "salt": 6.6,
+      "richness": 6.2,
+      "texture": 4.8
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍚",
+    "rating": 4.4,
+    "desc": "Two masala-seared boiled eggs nestled in fragrant saffron-mint basmati rice with raita.",
+    "cuisine_region": "Hyderabadi",
+    "allergens": [
+      "egg",
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 15,
+    "community_positive_count": 49,
+    "community_total_count": 54,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_25",
+    "name": "Baghara Baingan & 2 Rumali Roti",
+    "restaurant": "Deccan Bawarchi Mess",
+    "price": 170,
+    "meal": [
+      "dinner"
+    ],
+    "diet": "vegan",
+    "ingredients": [
+      "brinjal",
+      "peanut",
+      "sesame",
+      "coconut",
+      "tamarind",
+      "onion",
+      "wheat flour"
+    ],
+    "tags": [
+      "Hyderabadi"
+    ],
+    "vec": {
+      "spice": 6.2,
+      "sour": 6,
+      "sweet": 2.2,
+      "salt": 6.4,
+      "richness": 7.4,
+      "texture": 4.2
+    },
+    "area": "BTM Layout",
+    "available": false,
+    "confidence": "VERIFIED",
+    "emoji": "🍚",
+    "rating": 4.4,
+    "desc": "Baby eggplants simmered in nutty sesame-peanut-tamarind gravy with paper-thin flatbreads.",
+    "cuisine_region": "Hyderabadi",
+    "allergens": [
+      "peanuts",
+      "sesame",
+      "gluten"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 20,
+    "community_positive_count": 27,
+    "community_total_count": 33,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_26",
+    "name": "Kanda Poha with Sev & Lemon",
+    "restaurant": "Sahyadri Poli Bhaji",
+    "price": 75,
+    "meal": [
+      "breakfast",
+      "snack"
+    ],
+    "diet": "vegan",
+    "ingredients": [
+      "poha",
+      "onion",
+      "peanut",
+      "lemon",
+      "green chili",
+      "curry leaves",
+      "sev",
+      "turmeric"
+    ],
+    "tags": [
+      "Maharashtrian",
+      "Gluten-Free",
+      "Quick",
+      "Budget Pick",
+      "Light"
+    ],
+    "vec": {
+      "spice": 3.2,
+      "sour": 5.4,
+      "sweet": 2.8,
+      "salt": 5.8,
+      "richness": 2.8,
+      "texture": 5.8
+    },
+    "area": "HSR Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥘",
+    "rating": 4.5,
+    "desc": "Fluffy flattened rice sautéed with onions, roasted peanuts, mustard seeds, turmeric, and fresh lemon.",
+    "cuisine_region": "Maharashtrian",
+    "allergens": [
+      "peanuts"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 10,
+    "community_positive_count": 61,
+    "community_total_count": 66,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_27",
+    "name": "Puneri Misal Pav (2 Pav)",
+    "restaurant": "Sahyadri Poli Bhaji",
+    "price": 110,
+    "meal": [
+      "breakfast",
+      "snack",
+      "lunch"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "moth beans",
+      "wheat flour",
+      "butter",
+      "farsan",
+      "onion",
+      "lemon",
+      "chili",
+      "garlic"
+    ],
+    "tags": [
+      "Maharashtrian",
+      "Quick",
+      "Budget Pick",
+      "Bold Spice"
+    ],
+    "vec": {
+      "spice": 9,
+      "sour": 4.8,
+      "sweet": 1.4,
+      "salt": 7.2,
+      "richness": 5.2,
+      "texture": 8.8
+    },
+    "area": "HSR Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥘",
+    "rating": 4.5,
+    "desc": "Fiery sprouted moth-bean curry layered with crunchy farsan, chopped onion, and soft buttered pav.",
+    "cuisine_region": "Maharashtrian",
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 12,
+    "community_positive_count": 53,
+    "community_total_count": 60,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_28",
+    "name": "Pithla Bhakri with Thecha",
+    "restaurant": "Sahyadri Poli Bhaji",
+    "price": 140,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "vegan",
+    "ingredients": [
+      "besan",
+      "jowar flour",
+      "green chili",
+      "garlic",
+      "peanut",
+      "mustard seeds",
+      "curry leaves"
+    ],
+    "tags": [
+      "Maharashtrian",
+      "Gluten-Free",
+      "Bold Spice",
+      "Light"
+    ],
+    "vec": {
+      "spice": 7.6,
+      "sour": 2.2,
+      "sweet": 1.2,
+      "salt": 6.4,
+      "richness": 3.4,
+      "texture": 5.4
+    },
+    "area": "HSR Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥘",
+    "rating": 4.5,
+    "desc": "Rustic warm gram-flour curry served with hand-patted jowar flatbread and crushed chili-peanut thecha.",
+    "cuisine_region": "Maharashtrian",
+    "allergens": [
+      "peanuts"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 18,
+    "community_positive_count": 29,
+    "community_total_count": 33,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_29",
+    "name": "Sabudana Khichdi with Curd",
+    "restaurant": "Sahyadri Poli Bhaji",
+    "price": 105,
+    "meal": [
+      "breakfast",
+      "snack"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "sabudana",
+      "peanut",
+      "potato",
+      "curd",
+      "green chili",
+      "lemon",
+      "cumin",
+      "ghee"
+    ],
+    "tags": [
+      "Maharashtrian",
+      "Jain-Friendly",
+      "Gluten-Free",
+      "Quick",
+      "Budget Pick",
+      "Mild"
+    ],
+    "vec": {
+      "spice": 3,
+      "sour": 3.4,
+      "sweet": 3.2,
+      "salt": 5,
+      "richness": 4.2,
+      "texture": 6.2
+    },
+    "area": "HSR Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥘",
+    "rating": 4.5,
+    "desc": "Lightly spiced tapioca pearls tossed with crushed peanuts, potato cubes, green chili, and cool curd.",
+    "cuisine_region": "Maharashtrian",
+    "allergens": [
+      "peanuts",
+      "dairy"
+    ],
+    "is_jain_friendly": true,
+    "is_gluten_free": true,
+    "prep_minutes": 12,
+    "community_positive_count": 35,
+    "community_total_count": 39,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_30",
+    "name": "Ghee-Dipped Litti Chokha (3 pcs)",
+    "restaurant": "Magadh Litti Corner",
+    "price": 130,
+    "meal": [
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "wheat flour",
+      "sattu",
+      "ghee",
+      "brinjal",
+      "tomato",
+      "potato",
+      "mustard oil",
+      "garlic",
+      "lemon"
+    ],
+    "tags": [
+      "Bihari"
+    ],
+    "vec": {
+      "spice": 6.4,
+      "sour": 5.6,
+      "sweet": 1,
+      "salt": 6.8,
+      "richness": 6.8,
+      "texture": 7.8
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🔥",
+    "rating": 4.2,
+    "desc": "Charcoal-roasted wheat dough balls stuffed with tangy sattu, dipped in desi ghee with smoky brinjal-tomato chokha.",
+    "cuisine_region": "Bihari",
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 16,
+    "community_positive_count": 48,
+    "community_total_count": 52,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_31",
+    "name": "Sattu Stuffed Paratha & Curd",
+    "restaurant": "Magadh Litti Corner",
+    "price": 120,
+    "meal": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "wheat flour",
+      "sattu",
+      "onion",
+      "lemon",
+      "green chili",
+      "curd",
+      "mustard oil",
+      "ajwain"
+    ],
+    "tags": [
+      "Bihari"
+    ],
+    "vec": {
+      "spice": 5.2,
+      "sour": 4.6,
+      "sweet": 1.2,
+      "salt": 6.4,
+      "richness": 4.8,
+      "texture": 7
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🔥",
+    "rating": 4.2,
+    "desc": "Two hearty whole-wheat parathas filled with spiced roasted gram flour, pickled ajwain, and side curd.",
+    "cuisine_region": "Bihari",
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 14,
+    "community_positive_count": 39,
+    "community_total_count": 43,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_32",
+    "name": "Bihari Champaran Style Chicken Handi",
+    "restaurant": "Magadh Litti Corner",
+    "price": 225,
+    "meal": [
+      "dinner"
+    ],
+    "diet": "non-veg",
+    "ingredients": [
+      "chicken",
+      "garlic",
+      "onion",
+      "mustard oil",
+      "whole spices",
+      "wheat flour",
+      "red chili"
+    ],
+    "tags": [
+      "Bihari",
+      "Bold Spice"
+    ],
+    "vec": {
+      "spice": 8.4,
+      "sour": 1.8,
+      "sweet": 1,
+      "salt": 7.4,
+      "richness": 7.8,
+      "texture": 5.8
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "ESTIMATED",
+    "emoji": "🔥",
+    "rating": 4.2,
+    "desc": "Slow-cooked garlic-rich chicken curry in mustard oil with whole spices served alongside 2 tawa rotis.",
+    "cuisine_region": "Bihari",
+    "allergens": [
+      "gluten"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 25,
+    "community_positive_count": 28,
+    "community_total_count": 34,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_33",
+    "name": "Chana Ghugni & Chura Fry",
+    "restaurant": "Magadh Litti Corner",
+    "price": 90,
+    "meal": [
+      "snack"
+    ],
+    "diet": "vegan",
+    "ingredients": [
+      "black chickpeas",
+      "poha",
+      "onion",
+      "green chili",
+      "mustard oil",
+      "cumin",
+      "lemon"
+    ],
+    "tags": [
+      "Bihari",
+      "Gluten-Free",
+      "Quick",
+      "Budget Pick",
+      "Light"
+    ],
+    "vec": {
+      "spice": 6,
+      "sour": 4.2,
+      "sweet": 1.2,
+      "salt": 6.6,
+      "richness": 2.8,
+      "texture": 8.2
+    },
+    "area": "Koramangala",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🔥",
+    "rating": 4.2,
+    "desc": "Peppery black chickpea stir-fry topped with crunchy roasted flattened rice and chopped onion.",
+    "cuisine_region": "Bihari",
+    "allergens": [],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 10,
+    "community_positive_count": 25,
+    "community_total_count": 29,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_34",
+    "name": "Gujarati Sweet-Tangy Dal Khichdi",
+    "restaurant": "Thaliwala Kathiyawad",
+    "price": 135,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "rice",
+      "moong dal",
+      "curd",
+      "besan",
+      "jaggery",
+      "ghee",
+      "curry leaves",
+      "cumin"
+    ],
+    "tags": [
+      "Gujarati-Rajasthani",
+      "Jain-Friendly",
+      "Gluten-Free",
+      "Mild"
+    ],
+    "vec": {
+      "spice": 1.8,
+      "sour": 4.2,
+      "sweet": 6.2,
+      "salt": 4.8,
+      "richness": 4.4,
+      "texture": 2.6
+    },
+    "area": "HSR Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥣",
+    "rating": 4.4,
+    "desc": "Comforting moong-rice khichdi paired with sweet-sour Gujarati kadhi and mild roasted papad.",
+    "cuisine_region": "Gujarati-Rajasthani",
+    "allergens": [
+      "dairy"
+    ],
+    "is_jain_friendly": true,
+    "is_gluten_free": true,
+    "prep_minutes": 16,
+    "community_positive_count": 44,
+    "community_total_count": 49,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_35",
+    "name": "Sev Tamatar Nu Shaak & 3 Rotis",
+    "restaurant": "Thaliwala Kathiyawad",
+    "price": 145,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "tomato",
+      "sev",
+      "jaggery",
+      "ghee",
+      "wheat flour",
+      "cumin",
+      "turmeric",
+      "coriander"
+    ],
+    "tags": [
+      "Gujarati-Rajasthani",
+      "Jain-Friendly"
+    ],
+    "vec": {
+      "spice": 4.6,
+      "sour": 5.6,
+      "sweet": 5.4,
+      "salt": 6,
+      "richness": 5.2,
+      "texture": 6.6
+    },
+    "area": "HSR Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥣",
+    "rating": 4.4,
+    "desc": "Sweet-tangy spiced tomato gravy topped with crisp besan sev and soft ghee-brushed phulkas.",
+    "cuisine_region": "Gujarati-Rajasthani",
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "is_jain_friendly": true,
+    "is_gluten_free": false,
+    "prep_minutes": 15,
+    "community_positive_count": 38,
+    "community_total_count": 42,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_36",
+    "name": "Mini Dal Baati Churma Box",
+    "restaurant": "Thaliwala Kathiyawad",
+    "price": 195,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "wheat flour",
+      "ghee",
+      "toor dal",
+      "moong dal",
+      "jaggery",
+      "cardamom",
+      "cumin"
+    ],
+    "tags": [
+      "Gujarati-Rajasthani",
+      "Jain-Friendly"
+    ],
+    "vec": {
+      "spice": 4.8,
+      "sour": 2.2,
+      "sweet": 6.8,
+      "salt": 5.6,
+      "richness": 9,
+      "texture": 7.8
+    },
+    "area": "HSR Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥣",
+    "rating": 4.4,
+    "desc": "Two baked wheat baatis dipped in ghee, spicy Rajasthani panchmel dal, and sweet cardamom churma.",
+    "cuisine_region": "Gujarati-Rajasthani",
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "is_jain_friendly": true,
+    "is_gluten_free": false,
+    "prep_minutes": 22,
+    "community_positive_count": 52,
+    "community_total_count": 56,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_37",
+    "name": "Khaman Dhokla Snack Box (4 pcs)",
+    "restaurant": "Thaliwala Kathiyawad",
+    "price": 85,
+    "meal": [
+      "breakfast",
+      "snack"
+    ],
+    "diet": "vegan",
+    "ingredients": [
+      "besan",
+      "lemon",
+      "sugar",
+      "mustard seeds",
+      "green chili",
+      "curry leaves",
+      "coriander"
+    ],
+    "tags": [
+      "Gujarati-Rajasthani",
+      "Jain-Friendly",
+      "Gluten-Free",
+      "Quick",
+      "Budget Pick",
+      "Mild",
+      "Light"
+    ],
+    "vec": {
+      "spice": 2.6,
+      "sour": 5.8,
+      "sweet": 6.4,
+      "salt": 5,
+      "richness": 1.6,
+      "texture": 3.6
+    },
+    "area": "HSR Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥣",
+    "rating": 4.4,
+    "desc": "Steamed fluffy gram-flour squares soaked in sweet-tangy green chili mustard tempering.",
+    "cuisine_region": "Gujarati-Rajasthani",
+    "allergens": [],
+    "is_jain_friendly": true,
+    "is_gluten_free": true,
+    "prep_minutes": 8,
+    "community_positive_count": 43,
+    "community_total_count": 47,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_38",
+    "name": "Steamed Veg Darjeeling Momos (8 pcs)",
+    "restaurant": "Misty Hills Momo Bar",
+    "price": 115,
+    "meal": [
+      "snack",
+      "dinner",
+      "late_night"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "wheat flour",
+      "cabbage",
+      "carrot",
+      "paneer",
+      "ginger",
+      "garlic",
+      "soy sauce",
+      "red chili"
+    ],
+    "tags": [
+      "North-East",
+      "Budget Pick",
+      "Light"
+    ],
+    "vec": {
+      "spice": 6.2,
+      "sour": 3.6,
+      "sweet": 1.4,
+      "salt": 6.4,
+      "richness": 3.4,
+      "texture": 4.2
+    },
+    "area": "Indiranagar",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥟",
+    "rating": 4.5,
+    "desc": "Thin-wrapped steamed cabbage-carrot-paneer dumplings served with fiery roasted tomato-chili chutney.",
+    "cuisine_region": "North-East",
+    "allergens": [
+      "gluten",
+      "dairy",
+      "soy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 14,
+    "community_positive_count": 57,
+    "community_total_count": 62,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_39",
+    "name": "Chicken Thukpa Noodle Soup",
+    "restaurant": "Misty Hills Momo Bar",
+    "price": 155,
+    "meal": [
+      "dinner",
+      "late_night"
+    ],
+    "diet": "non-veg",
+    "ingredients": [
+      "chicken",
+      "wheat noodles",
+      "cabbage",
+      "carrot",
+      "ginger",
+      "garlic",
+      "lemon",
+      "soy sauce"
+    ],
+    "tags": [
+      "North-East",
+      "Light"
+    ],
+    "vec": {
+      "spice": 4.4,
+      "sour": 4.6,
+      "sweet": 1.2,
+      "salt": 6.2,
+      "richness": 2.8,
+      "texture": 4.6
+    },
+    "area": "Indiranagar",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥟",
+    "rating": 4.5,
+    "desc": "Brothy Himalayan noodle soup with shredded chicken, greens, ginger, garlic, and tangy lime.",
+    "cuisine_region": "North-East",
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 16,
+    "community_positive_count": 41,
+    "community_total_count": 45,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_40",
+    "name": "Clear Veg Thukpa Bowl",
+    "restaurant": "Misty Hills Momo Bar",
+    "price": 130,
+    "meal": [
+      "lunch",
+      "dinner",
+      "late_night"
+    ],
+    "diet": "vegan",
+    "ingredients": [
+      "wheat noodles",
+      "mushroom",
+      "cabbage",
+      "carrot",
+      "ginger",
+      "garlic",
+      "soy sauce",
+      "lemon"
+    ],
+    "tags": [
+      "North-East",
+      "Mild",
+      "Light"
+    ],
+    "vec": {
+      "spice": 2.8,
+      "sour": 3.6,
+      "sweet": 1.6,
+      "salt": 5.6,
+      "richness": 1.8,
+      "texture": 4.4
+    },
+    "area": "Indiranagar",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🥟",
+    "rating": 4.5,
+    "desc": "Light ginger-garlic vegetable broth loaded with soft noodles, bok choy, mushroom, and scallions.",
+    "cuisine_region": "North-East",
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 15,
+    "community_positive_count": 30,
+    "community_total_count": 34,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_41",
+    "name": "Smoked Chicken & Bamboo Shoot Rice",
+    "restaurant": "Misty Hills Momo Bar",
+    "price": 195,
+    "meal": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": "non-veg",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "bamboo shoot",
+      "garlic",
+      "ginger",
+      "green chili",
+      "coriander"
+    ],
+    "tags": [
+      "North-East",
+      "Gluten-Free"
+    ],
+    "vec": {
+      "spice": 5.6,
+      "sour": 4.8,
+      "sweet": 1,
+      "salt": 6.4,
+      "richness": 3.6,
+      "texture": 5.2
+    },
+    "area": "Indiranagar",
+    "available": true,
+    "confidence": "ESTIMATED",
+    "emoji": "🥟",
+    "rating": 4.5,
+    "desc": "Earthy North-Eastern stir-fried rice tossed with tender chicken, bamboo shoot, and mild chili.",
+    "cuisine_region": "North-East",
+    "allergens": [],
+    "is_jain_friendly": false,
+    "is_gluten_free": true,
+    "prep_minutes": 18,
+    "community_positive_count": 18,
+    "community_total_count": 23,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_42",
+    "name": "Double Masala Cheese Maggi",
+    "restaurant": "Hostel Night Canteen",
+    "price": 85,
+    "meal": [
+      "snack",
+      "late_night"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "wheat noodles",
+      "cheese",
+      "butter",
+      "peas",
+      "carrot",
+      "green chili",
+      "masala"
+    ],
+    "tags": [
+      "Pan-Indian",
+      "Quick",
+      "Budget Pick"
+    ],
+    "vec": {
+      "spice": 5.8,
+      "sour": 1.4,
+      "sweet": 1.8,
+      "salt": 8.2,
+      "richness": 7.2,
+      "texture": 4.8
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍜",
+    "rating": 4.1,
+    "desc": "Late-night student classic: spiced instant noodles simmered with peas, carrots, butter, and melted cheese.",
+    "cuisine_region": "Pan-Indian",
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 10,
+    "community_positive_count": 72,
+    "community_total_count": 80,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_43",
+    "name": "Egg Fried Rice & Manchurian Dry",
+    "restaurant": "Hostel Night Canteen",
+    "price": 155,
+    "meal": [
+      "dinner",
+      "late_night"
+    ],
+    "diet": "egg",
+    "ingredients": [
+      "rice",
+      "egg",
+      "cabbage",
+      "carrot",
+      "soy sauce",
+      "garlic",
+      "spring onion",
+      "wheat flour"
+    ],
+    "tags": [
+      "Pan-Indian"
+    ],
+    "vec": {
+      "spice": 6.2,
+      "sour": 3.4,
+      "sweet": 2.4,
+      "salt": 8,
+      "richness": 6,
+      "texture": 7.4
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍜",
+    "rating": 4.1,
+    "desc": "Indo-Chinese wok-tossed egg rice paired with crisp cabbage-carrot veg manchurian balls.",
+    "cuisine_region": "Pan-Indian",
+    "allergens": [
+      "egg",
+      "soy",
+      "gluten"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 15,
+    "community_positive_count": 51,
+    "community_total_count": 59,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_44",
+    "name": "Mumbai Masala Toast & Bun Maska",
+    "restaurant": "Hostel Night Canteen",
+    "price": 100,
+    "meal": [
+      "breakfast",
+      "snack",
+      "late_night"
+    ],
+    "diet": "veg",
+    "ingredients": [
+      "bread",
+      "potato",
+      "cheese",
+      "butter",
+      "mint chutney",
+      "onion",
+      "chaat masala"
+    ],
+    "tags": [
+      "Pan-Indian",
+      "Quick",
+      "Budget Pick"
+    ],
+    "vec": {
+      "spice": 4.4,
+      "sour": 3.4,
+      "sweet": 4,
+      "salt": 6.6,
+      "richness": 7.4,
+      "texture": 8.2
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "ESTIMATED",
+    "emoji": "🍜",
+    "rating": 4.1,
+    "desc": "Grilled spiced potato-mint-cheese sandwich bundled with a sweet buttered Irani bun.",
+    "cuisine_region": "Pan-Indian",
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 10,
+    "community_positive_count": 29,
+    "community_total_count": 34,
+    "data_source": "DEMO_CATALOGUE"
+  },
+  {
+    "id": "dish_45",
+    "name": "Boiled Egg Bhurji Pav (3 Eggs)",
+    "restaurant": "Hostel Night Canteen",
+    "price": 115,
+    "meal": [
+      "breakfast",
+      "dinner",
+      "late_night"
+    ],
+    "diet": "egg",
+    "ingredients": [
+      "egg",
+      "wheat flour",
+      "butter",
+      "tomato",
+      "onion",
+      "green chili",
+      "black pepper",
+      "coriander"
+    ],
+    "tags": [
+      "Pan-Indian",
+      "Quick",
+      "Budget Pick"
+    ],
+    "vec": {
+      "spice": 5.6,
+      "sour": 2.4,
+      "sweet": 1.4,
+      "salt": 7,
+      "richness": 6.4,
+      "texture": 5.6
+    },
+    "area": "BTM Layout",
+    "available": true,
+    "confidence": "VERIFIED",
+    "emoji": "🍜",
+    "rating": 4.1,
+    "desc": "Peppery skillet-tossed egg bhurji cooked with tomatoes, onions, and two toasted butter pavs.",
+    "cuisine_region": "Pan-Indian",
+    "allergens": [
+      "egg",
+      "gluten",
+      "dairy"
+    ],
+    "is_jain_friendly": false,
+    "is_gluten_free": false,
+    "prep_minutes": 12,
+    "community_positive_count": 44,
+    "community_total_count": 49,
+    "data_source": "DEMO_CATALOGUE"
+  }
+]

@@ -1,0 +1,250 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Reusable Global Primitives ---
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 160 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isVerifiedEmail() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerifiedEmail() && (
+        request.auth.token.email == 'tanulovepriya.2006@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidAxis(val) {
+      return val is number && val >= 1 && val <= 10;
+    }
+
+    function isValidTasteVector(vec) {
+      return vec is map
+        && vec.keys().hasAll(['spice', 'sour', 'sweet', 'salt', 'richness', 'texture'])
+        && vec.keys().hasOnly(['spice', 'sour', 'sweet', 'salt', 'richness', 'texture'])
+        && isValidAxis(vec.spice)
+        && isValidAxis(vec.sour)
+        && isValidAxis(vec.sweet)
+        && isValidAxis(vec.salt)
+        && isValidAxis(vec.richness)
+        && isValidAxis(vec.texture);
+    }
+
+    function isValidStringList(arr, maxLen) {
+      return arr is list
+        && arr.size() <= maxLen
+        && (arr.size() == 0 || (arr[0] is string && arr[0].size() <= 80));
+    }
+
+    // --- Entity Validation Blueprints ---
+    function isValidRestaurant(data) {
+      return data.keys().hasAll(['id', 'name', 'area', 'rating', 'is_sponsored', 'data_source', 'seeded_by', 'updated_at'])
+        && data.keys().hasOnly(['id', 'name', 'area', 'cuisine_region', 'rating', 'is_sponsored', 'data_source', 'seeded_by', 'updated_at'])
+        && isValidId(data.id)
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 120
+        && data.area is string && data.area.size() >= 1 && data.area.size() <= 64
+        && (!('cuisine_region' in data) || (data.cuisine_region is string && data.cuisine_region.size() <= 64))
+        && data.rating is number && data.rating >= 0 && data.rating <= 5
+        && data.is_sponsored is bool
+        && data.data_source == 'DEMO_CATALOGUE'
+        && data.seeded_by is string && data.seeded_by.size() <= 128 && data.seeded_by == request.auth.uid
+        && data.updated_at is timestamp;
+    }
+
+    function isValidDish(data) {
+      return data.keys().hasAll([
+          'id', 'restaurant_id', 'restaurant_name', 'name', 'price', 'cuisine',
+          'meal_types', 'dietary_label', 'ingredients', 'allergens', 'taste_vector',
+          'area', 'is_available', 'confidence_flag', 'data_source', 'seeded_by', 'updated_at'
+        ])
+        && data.keys().hasOnly([
+          'id', 'restaurant_id', 'restaurant_name', 'name', 'description', 'price', 'cuisine',
+          'meal_types', 'dietary_label', 'ingredients', 'allergens', 'taste_vector',
+          'area', 'prep_minutes', 'is_available', 'community_positive_count',
+          'community_total_count', 'confidence_flag', 'data_source', 'seeded_by', 'updated_at'
+        ])
+        && isValidId(data.id)
+        && isValidId(data.restaurant_id)
+        && data.restaurant_name is string && data.restaurant_name.size() >= 1 && data.restaurant_name.size() <= 120
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 140
+        && (!('description' in data) || (data.description is string && data.description.size() <= 400))
+        && data.price is number && data.price >= 1 && data.price <= 5000
+        && data.cuisine is string && data.cuisine.size() >= 1 && data.cuisine.size() <= 64
+        && isValidStringList(data.meal_types, 6)
+        && data.dietary_label in ['veg', 'egg', 'non-veg']
+        && isValidStringList(data.ingredients, 25)
+        && isValidStringList(data.allergens, 15)
+        && isValidTasteVector(data.taste_vector)
+        && data.area is string && data.area.size() >= 1 && data.area.size() <= 64
+        && (!('prep_minutes' in data) || (data.prep_minutes is number && data.prep_minutes >= 1 && data.prep_minutes <= 180))
+        && data.is_available is bool
+        && (!('community_positive_count' in data) || (data.community_positive_count is number && data.community_positive_count >= 0))
+        && (!('community_total_count' in data) || (data.community_total_count is number && data.community_total_count >= 0))
+        && data.confidence_flag in ['VERIFIED', 'ESTIMATED']
+        && data.data_source == 'DEMO_CATALOGUE'
+        && data.seeded_by is string && data.seeded_by.size() <= 128 && data.seeded_by == request.auth.uid
+        && data.updated_at is timestamp;
+    }
+
+    function isValidTasteProfile(data) {
+      return data.keys().hasAll([
+          'uid', 'palate_vector', 'preferred_ingredients', 'excluded_ingredients',
+          'dietary_preference', 'default_budget', 'consent_given', 'created_at', 'updated_at'
+        ])
+        && data.keys().hasOnly([
+          'uid', 'palate_vector', 'preferred_ingredients', 'excluded_ingredients',
+          'dietary_preference', 'default_budget', 'home_region', 'consent_given',
+          'created_at', 'updated_at'
+        ])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && isValidTasteVector(data.palate_vector)
+        && isValidStringList(data.preferred_ingredients, 25)
+        && isValidStringList(data.excluded_ingredients, 25)
+        && data.dietary_preference in ['any', 'veg', 'egg', 'non-veg']
+        && data.default_budget is number && data.default_budget >= 50 && data.default_budget <= 2000
+        && (!('home_region' in data) || data.home_region == null || (data.home_region is string && data.home_region.size() <= 64))
+        && data.consent_given is bool
+        && data.created_at is timestamp
+        && data.updated_at is timestamp;
+    }
+
+    function isValidFeedbackLog(data) {
+      return data.keys().hasAll(['id', 'uid', 'dish_id', 'dish_name', 'signal', 'vector_delta', 'created_at'])
+        && data.keys().hasOnly(['id', 'uid', 'dish_id', 'dish_name', 'signal', 'vector_delta', 'created_at'])
+        && isValidId(data.id)
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && isValidId(data.dish_id)
+        && data.dish_name is string && data.dish_name.size() >= 1 && data.dish_name.size() <= 140
+        && data.signal in ['matches', 'too_spicy', 'too_oily', 'not_familiar', 'save', 'not_for_me']
+        && data.vector_delta is map
+        && data.created_at is timestamp;
+    }
+
+    function isValidSavedDish(data) {
+      return data.keys().hasAll([
+          'id', 'uid', 'dish_id', 'dish_name', 'restaurant_name',
+          'price', 'cuisine', 'dietary_label', 'confidence_flag', 'created_at'
+        ])
+        && data.keys().hasOnly([
+          'id', 'uid', 'dish_id', 'dish_name', 'restaurant_name',
+          'price', 'cuisine', 'dietary_label', 'confidence_flag', 'created_at'
+        ])
+        && isValidId(data.id)
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && isValidId(data.dish_id)
+        && data.dish_name is string && data.dish_name.size() >= 1 && data.dish_name.size() <= 140
+        && data.restaurant_name is string && data.restaurant_name.size() >= 1 && data.restaurant_name.size() <= 120
+        && data.price is number && data.price >= 1 && data.price <= 5000
+        && data.cuisine is string && data.cuisine.size() <= 64
+        && data.dietary_label in ['veg', 'egg', 'non-veg']
+        && data.confidence_flag in ['VERIFIED', 'ESTIMATED']
+        && data.created_at is timestamp;
+    }
+
+    function isValidMetaDoc(data) {
+      return data.keys().hasAll(['seeded', 'dish_count', 'restaurant_count', 'data_source', 'seeded_by', 'updated_at'])
+        && data.keys().hasOnly(['seeded', 'dish_count', 'restaurant_count', 'data_source', 'seeded_by', 'updated_at'])
+        && data.seeded is bool
+        && data.dish_count is number && data.dish_count >= 0 && data.dish_count <= 200
+        && data.restaurant_count is number && data.restaurant_count >= 0 && data.restaurant_count <= 100
+        && data.data_source == 'DEMO_CATALOGUE'
+        && data.seeded_by is string && data.seeded_by.size() <= 128 && data.seeded_by == request.auth.uid
+        && data.updated_at is timestamp;
+    }
+
+    // --- Collection Rules ---
+
+    // Startup connectivity check (read-only)
+    match /test/{docId} {
+      allow get: if isValidId(docId);
+      allow list, write: if false;
+    }
+
+    // Admin marker docs (server/console managed)
+    match /admins/{uid} {
+      allow get: if isOwner(uid);
+      allow list, write: if false;
+    }
+
+    // Public Demo Catalogue metadata sentinel
+    match /meta/{docId} {
+      allow get: if isValidId(docId);
+      allow list: if false;
+      allow create: if isSignedIn() && isValidId(docId) && isValidMetaDoc(incoming()) && incoming().updated_at == request.time && (isAdmin() || isVerifiedEmail());
+      allow update: if isSignedIn() && isValidId(docId) && isValidMetaDoc(incoming()) && incoming().updated_at == request.time && (isAdmin() || (incoming().seeded_by == existing().seeded_by && isVerifiedEmail()));
+      allow delete: if isAdmin() && isValidId(docId);
+    }
+
+    // Public Demo Catalogue Restaurants (non-PII, idempotent create by verified users; update/delete admin-only)
+    match /restaurants/{restaurantId} {
+      allow get: if isValidId(restaurantId);
+      allow list: if resource.data.data_source == 'DEMO_CATALOGUE';
+      allow create: if isSignedIn() && isValidId(restaurantId) && isValidRestaurant(incoming()) && incoming().updated_at == request.time && (isAdmin() || isVerifiedEmail());
+      allow update: if isAdmin() && isValidId(restaurantId) && isValidRestaurant(incoming()) && incoming().updated_at == request.time && incoming().id == existing().id;
+      allow delete: if isAdmin() && isValidId(restaurantId);
+    }
+
+    // Public Demo Catalogue Dishes (non-PII, immutable to non-admins once seeded)
+    match /dishes/{dishId} {
+      allow get: if isValidId(dishId);
+      allow list: if resource.data.data_source == 'DEMO_CATALOGUE';
+      allow create: if isSignedIn() && isValidId(dishId) && isValidDish(incoming()) && incoming().updated_at == request.time && (isAdmin() || isVerifiedEmail());
+      allow update: if isAdmin() && isValidId(dishId) && isValidDish(incoming()) && incoming().updated_at == request.time && incoming().id == existing().id;
+      allow delete: if isAdmin() && isValidId(dishId);
+    }
+
+    // Private Taste Passports (strictly owner-only CRUD)
+    match /taste_profiles/{uid} {
+      allow get: if isValidId(uid) && (isOwner(uid) || isAdmin());
+      allow list: if false;
+      allow create: if isSignedIn() && isValidId(uid) && isOwner(uid) && isValidTasteProfile(incoming()) && incoming().created_at == request.time && incoming().updated_at == request.time;
+      allow update: if isSignedIn() && isValidId(uid) && isOwner(uid) && isValidTasteProfile(incoming()) && incoming().uid == existing().uid && incoming().created_at == existing().created_at && incoming().updated_at == request.time && incoming().diff(existing()).affectedKeys().hasOnly(['palate_vector', 'preferred_ingredients', 'excluded_ingredients', 'dietary_preference', 'default_budget', 'home_region', 'consent_given', 'updated_at']);
+      allow delete: if isSignedIn() && isValidId(uid) && isOwner(uid);
+    }
+
+    // Private Immutable Feedback Logs (owner-only read/list/create/delete)
+    match /feedback_logs/{logId} {
+      allow get: if isSignedIn() && isValidId(logId) && resource.data.uid == request.auth.uid;
+      allow list: if isSignedIn() && resource.data.uid == request.auth.uid;
+      allow create: if isSignedIn() && isValidId(logId) && isValidFeedbackLog(incoming()) && incoming().id == logId && incoming().created_at == request.time;
+      allow update: if false;
+      allow delete: if isSignedIn() && isValidId(logId) && resource.data.uid == request.auth.uid;
+    }
+
+    // Private Saved Dishes (owner-only read/list/create/delete)
+    match /saved_dishes/{saveId} {
+      allow get: if isSignedIn() && isValidId(saveId) && resource.data.uid == request.auth.uid;
+      allow list: if isSignedIn() && resource.data.uid == request.auth.uid;
+      allow create: if isSignedIn() && isValidId(saveId) && isValidSavedDish(incoming()) && incoming().id == saveId && incoming().created_at == request.time;
+      allow update: if false;
+      allow delete: if isSignedIn() && isValidId(saveId) && resource.data.uid == request.auth.uid;
+    }
+  }
+}

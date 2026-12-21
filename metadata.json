@@ -1,0 +1,8 @@
+{
+  "name": "Remix Swiggy Hostel Drop",
+  "description": "A mobile-first app enabling students to batch-order food to campus drop points via live Swiggy MCP integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
